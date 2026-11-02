@@ -1,4 +1,5 @@
-# DylanOS Configuration
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">DylanOS Configuration</h1>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/apps/dylanos-configuration/assets/dylanos-configuration.svg" alt="Icono de DylanOS Configuration" width="112">

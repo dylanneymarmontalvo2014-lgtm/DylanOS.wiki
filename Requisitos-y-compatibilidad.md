@@ -1,4 +1,5 @@
-# Requisitos y compatibilidad
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Requisitos y compatibilidad</h1>
 
 DylanOS se construye para equipos **amd64/x86_64**. La compatibilidad final depende del kernel Linux, el firmware incluido, la GPU y los dispositivos del equipo.
 

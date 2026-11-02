@@ -1,4 +1,5 @@
-# Diagnóstico rápido
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Diagnóstico rápido</h1>
 
 ## 1. Define el síntoma
 

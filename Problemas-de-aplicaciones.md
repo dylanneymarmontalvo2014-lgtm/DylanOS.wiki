@@ -1,4 +1,5 @@
-# Problemas de aplicaciones
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Problemas de aplicaciones</h1>
 
 ## No abre desde el menú
 

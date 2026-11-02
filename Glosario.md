@@ -1,4 +1,5 @@
-# Glosario
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Glosario</h1>
 
 | Término | Significado en DylanOS |
 |---|---|

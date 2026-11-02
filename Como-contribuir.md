@@ -1,4 +1,5 @@
-# Cómo contribuir
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Cómo contribuir</h1>
 
 Las contribuciones pueden ser código, documentación, pruebas, reproducciones, traducciones o revisión visual.
 

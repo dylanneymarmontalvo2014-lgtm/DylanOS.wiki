@@ -1,4 +1,5 @@
-# Reportar un problema
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Reportar un problema</h1>
 
 Antes de crear un issue, busca por el mensaje de error, aplicación y síntoma. Si existe, añade información nueva sin duplicar el informe.
 

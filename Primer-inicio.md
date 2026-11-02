@@ -1,4 +1,5 @@
-# Primer inicio
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Primer inicio</h1>
 
 Después de entrar por primera vez, dedica unos minutos a validar el sistema antes de copiar todos tus datos o personalizarlo en profundidad.
 

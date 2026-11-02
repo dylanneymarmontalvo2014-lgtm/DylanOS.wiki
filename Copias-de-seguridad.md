@@ -1,4 +1,5 @@
-# Copias de seguridad
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Copias de seguridad</h1>
 
 Una copia útil es reciente, verificable y separada del disco principal.
 

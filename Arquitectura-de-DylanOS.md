@@ -1,4 +1,5 @@
-# Arquitectura de DylanOS
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Arquitectura de DylanOS</h1>
 
 DylanOS se organiza en capas para separar la base Debian, el shell Plasma, las aplicaciones y el proceso de construcción.
 

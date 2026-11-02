@@ -1,4 +1,5 @@
-# DylanOS Calculator y App Center
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">DylanOS Calculator y App Center</h1>
 
 ## DylanOS Calculator
 

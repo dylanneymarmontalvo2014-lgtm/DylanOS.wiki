@@ -1,4 +1,5 @@
-# Perfiles y paquetes
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Perfiles y paquetes</h1>
 
 La selección se divide en listas para mantener explícita la composición de la imagen.
 

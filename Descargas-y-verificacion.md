@@ -1,4 +1,5 @@
-# Descargas y verificación
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Descargas y verificación</h1>
 
 Las imágenes oficiales deben publicarse en la sección [Releases del repositorio DylanOS](https://github.com/dylanneymarmontalvo2014-lgtm/DylanOS/releases), acompañadas de notas y una suma SHA-256.
 

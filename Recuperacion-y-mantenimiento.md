@@ -1,4 +1,5 @@
-# Recuperación y mantenimiento
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Recuperación y mantenimiento</h1>
 
 ## Disco lleno
 

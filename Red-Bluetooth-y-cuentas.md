@@ -1,4 +1,5 @@
-# Red, Bluetooth y cuentas
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Red, Bluetooth y cuentas</h1>
 
 ## Wi-Fi y Ethernet
 

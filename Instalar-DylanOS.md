@@ -1,4 +1,5 @@
-# Instalar DylanOS
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Instalar DylanOS</h1>
 
 El instalador oficial se abre desde el acceso **Instalar DylanOS** de la sesión live o con:
 

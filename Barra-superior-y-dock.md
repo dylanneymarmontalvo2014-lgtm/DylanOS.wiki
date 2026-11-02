@@ -1,4 +1,5 @@
-# Barra superior y dock
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Barra superior y dock</h1>
 
 La barra superior y el dock forman la navegación principal del escritorio. Ambos pertenecen al shell de Plasma, no a una aplicación concreta.
 

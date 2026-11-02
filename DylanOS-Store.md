@@ -1,4 +1,5 @@
-# DylanOS Store
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">DylanOS Store</h1>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-store.svg" alt="Icono de DylanOS Store" width="112">

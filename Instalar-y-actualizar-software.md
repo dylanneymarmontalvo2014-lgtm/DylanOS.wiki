@@ -1,4 +1,5 @@
-# Instalar y actualizar software
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Instalar y actualizar software</h1>
 
 ## Ruta recomendada
 

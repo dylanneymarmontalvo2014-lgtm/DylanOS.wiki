@@ -1,102 +1,189 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/logo.png" alt="Logotipo oficial de DylanOS" width="132">
-  <h1>DylanOS Crimson 1.0</h1>
-  <p><strong>La wiki general para instalar, conocer, personalizar y mantener DylanOS.</strong></p>
-  <p>Debian 13 · KDE Plasma 6 · Qt 6 · Identidad Crimson</p>
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/hero-home.png" alt="DylanOS Crimson: la wiki general, con una composición negra y carmesí alrededor del logotipo" width="100%">
+</p>
 
-![Fondo oficial DylanOS Crimson](https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/wallpapers/dylanos-default.png)
+<p align="center">
+  <a href="Capitulo-1-Empezar"><strong>Empieza aquí</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="Catalogo-de-aplicaciones"><strong>Aplicaciones</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="Diagnostico-rapido"><strong>Soporte</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="Como-contribuir"><strong>Contribuir</strong></a>
+</p>
+
+<p align="center">
+  <sub>DEBIAN 13 &nbsp;·&nbsp; KDE PLASMA 6 &nbsp;·&nbsp; QT 6 &nbsp;·&nbsp; CRIMSON 1.0</sub>
+</p>
+
+<br>
+
+<h2 align="center">Encuentra exactamente lo que necesitas.</h2>
+
+<p align="center">
+  Instala el sistema, descubre cada aplicación o resuelve un problema.<br>
+  Todo está organizado alrededor de la tarea que quieres completar.
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <strong>Nuevo en DylanOS</strong><br>
+      <sub>Conoce el sistema y prepara tu equipo.</sub><br><br>
+      <a href="Que-es-DylanOS-Crimson">Descubrir DylanOS →</a>
+    </td>
+    <td align="center" width="25%">
+      <strong>Quiero instalar</strong><br>
+      <sub>Compatibilidad, descarga, USB e instalación.</sub><br><br>
+      <a href="Capitulo-1-Empezar">Abrir la guía →</a>
+    </td>
+    <td align="center" width="25%">
+      <strong>Quiero configurar</strong><br>
+      <sub>Apariencia, dispositivos y preferencias.</sub><br><br>
+      <a href="Capitulo-4-Personalizacion-y-dispositivos">Personalizar →</a>
+    </td>
+    <td align="center" width="25%">
+      <strong>Necesito ayuda</strong><br>
+      <sub>Diagnóstico por síntoma y recuperación.</sub><br><br>
+      <a href="Diagnostico-rapido">Resolver un problema →</a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h2 align="center">Ocho capítulos. Un solo sistema.</h2>
+
+<p align="center">
+  Una ruta clara desde el primer arranque hasta la arquitectura interna.
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="Capitulo-1-Empezar"><img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/chapter-01.png" alt="Capítulo 1: Empieza aquí" width="100%"></a>
+      <br><strong>01 · Empezar</strong><br>
+      <sub>Requisitos, prueba, USB, instalación y primer inicio.</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="Capitulo-2-Escritorio-Crimson"><img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/chapter-02.png" alt="Capítulo 2: El escritorio Crimson" width="100%"></a>
+      <br><strong>02 · El escritorio Crimson</strong><br>
+      <sub>Barra superior, dock, Spotlight, controles y atajos.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="Capitulo-3-Aplicaciones-DylanOS"><img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/chapter-03.png" alt="Capítulo 3: Aplicaciones DylanOS" width="100%"></a>
+      <br><strong>03 · Aplicaciones DylanOS</strong><br>
+      <sub>Explorer, Configuration, Store, Workspace y más.</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="Capitulo-4-Personalizacion-y-dispositivos"><img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/chapter-04.png" alt="Capítulo 4: Hazlo tuyo" width="100%"></a>
+      <br><strong>04 · Personalización y dispositivos</strong><br>
+      <sub>Tema, pantalla, sonido, energía, red y cuentas.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="Capitulo-5-Archivos-software-y-datos"><img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/chapter-05.png" alt="Capítulo 5: Archivos, software y datos" width="100%"></a>
+      <br><strong>05 · Archivos, software y datos</strong><br>
+      <sub>Organización, actualizaciones, copias y privacidad.</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="Capitulo-6-Solucion-de-problemas"><img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/chapter-06.png" alt="Capítulo 6: Resuelve con claridad" width="100%"></a>
+      <br><strong>06 · Solución de problemas</strong><br>
+      <sub>Arranque, red, audio, aplicaciones y recuperación.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="Capitulo-7-Uso-avanzado-y-desarrollo"><img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/chapter-07.png" alt="Capítulo 7: Ve más allá" width="100%"></a>
+      <br><strong>07 · Uso avanzado y desarrollo</strong><br>
+      <sub>Arquitectura, construcción, perfiles y QA.</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="Capitulo-8-Proyecto-y-comunidad"><img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/chapter-08.png" alt="Capítulo 8: Construimos juntos" width="100%"></a>
+      <br><strong>08 · Proyecto y comunidad</strong><br>
+      <sub>Contribución, identidad, licencias y glosario.</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h2 align="center">Las aplicaciones esenciales, diseñadas como un conjunto.</h2>
+
+<p align="center">
+  Cada tarea principal tiene una aplicación oficial, un nombre claro y una integración real.
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/apps/dylanos-explorer/assets/dylanos-explorer.svg" alt="DylanOS Explorer" width="72"><br>
+      <strong>Explorer</strong><br>
+      <sub>Archivos y dispositivos con KIO.</sub><br><br>
+      <a href="DylanOS-Explorer">Conocer Explorer →</a>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/apps/dylanos-configuration/assets/dylanos-configuration.svg" alt="DylanOS Configuration" width="72"><br>
+      <strong>Configuration</strong><br>
+      <sub>El único centro de configuración.</sub><br><br>
+      <a href="DylanOS-Configuration">Abrir la guía →</a>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-store.svg" alt="DylanOS Store" width="72"><br>
+      <strong>Store</strong><br>
+      <sub>Software y actualizaciones reales.</sub><br><br>
+      <a href="DylanOS-Store">Explorar Store →</a>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-console.svg" alt="DylanOS Console" width="72"><br>
+      <strong>Console</strong><br>
+      <sub>Kitty, Bash y la experiencia Crimson.</sub><br><br>
+      <a href="DylanOS-Console">Usar Console →</a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h2 align="center">Diseñado con intención.</h2>
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Una app por función</strong><br>
+      <sub>Menos duplicados. Menos decisiones innecesarias. Más claridad.</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>Acciones reales</strong><br>
+      <sub>Cada control actúa sobre el sistema o abre el módulo responsable.</sub>
+    </td>
+    <td align="center" width="33%">
+      <strong>Privacidad local</strong><br>
+      <sub>Sin telemetría propia y con datos bajo el control del usuario.</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
 
 > [!NOTE]
-> Esta wiki documenta **DylanOS Crimson 1.0** como sistema estable. Las funciones descritas se basan en el código y la documentación vigentes de la rama `development`; cuando una función depende del equipo, la red o un servicio externo, el artículo lo indica expresamente.
+> Esta wiki documenta **DylanOS Crimson 1.0** como sistema estable. Las funciones se basan en el código y la documentación vigentes; cuando algo depende del hardware, la red o un servicio externo, el artículo lo indica expresamente.
 
-## Encuentra lo que necesitas
+<h2 align="center">¿Algo no funciona?</h2>
 
-| Quiero… | Empieza aquí |
-|---|---|
-| conocer el sistema | [Qué es DylanOS Crimson](Que-es-DylanOS-Crimson) |
-| comprobar si mi equipo es compatible | [Requisitos y compatibilidad](Requisitos-y-compatibilidad) |
-| obtener una imagen oficial | [Descargas y verificación](Descargas-y-verificacion) |
-| probar DylanOS sin instalar | [Probar en una máquina virtual](Probar-en-una-maquina-virtual) |
-| preparar un USB | [Crear un USB de instalación](Crear-un-USB-de-instalacion) |
-| instalar en un disco | [Instalar DylanOS](Instalar-DylanOS) |
-| aprender a usar el escritorio | [Recorrido por el escritorio](Recorrido-por-el-escritorio) |
-| buscar apps y proyectos | [Buscar con Spotlight](Buscar-con-Spotlight) |
-| administrar archivos | [DylanOS Explorer](DylanOS-Explorer) |
-| cambiar ajustes del sistema | [DylanOS Configuration](DylanOS-Configuration) |
-| instalar o actualizar programas | [DylanOS Store](DylanOS-Store) |
-| usar la terminal | [DylanOS Console](DylanOS-Console) |
-| resolver un fallo | [Diagnóstico rápido](Diagnostico-rapido) |
-| contribuir al proyecto | [Cómo contribuir](Como-contribuir) |
-
-## Capítulos
-
-### 1. Empezar
-
-Conoce DylanOS, revisa compatibilidad, prepara el medio de instalación y completa el primer inicio.
-
-[[Abrir el capítulo 1 →|Capitulo-1-Empezar]]
-
-### 2. El escritorio Crimson
-
-Aprende la barra superior, el dock, Spotlight, el Centro de Control, las ventanas y los atajos.
-
-[[Abrir el capítulo 2 →|Capitulo-2-Escritorio-Crimson]]
-
-### 3. Aplicaciones DylanOS
-
-Guías de Explorer, Configuration, Store, Workspace, Console, Calculator y App Center.
-
-[[Abrir el capítulo 3 →|Capitulo-3-Aplicaciones-DylanOS]]
-
-### 4. Personalización y dispositivos
-
-Configura apariencia, pantalla, sonido, energía, red, Bluetooth, cuentas y aplicaciones predeterminadas.
-
-[[Abrir el capítulo 4 →|Capitulo-4-Personalizacion-y-dispositivos]]
-
-### 5. Archivos, software y datos
-
-Organiza archivos, administra software, protege tu información y prepara copias de seguridad.
-
-[[Abrir el capítulo 5 →|Capitulo-5-Archivos-software-y-datos]]
-
-### 6. Solución de problemas
-
-Diagnósticos por síntoma para arranque, red, audio, vídeo, aplicaciones y recuperación.
-
-[[Abrir el capítulo 6 →|Capitulo-6-Solucion-de-problemas]]
-
-### 7. Uso avanzado y desarrollo
-
-Arquitectura, perfiles, construcción de imágenes, QA y desarrollo de componentes DylanOS.
-
-[[Abrir el capítulo 7 →|Capitulo-7-Uso-avanzado-y-desarrollo]]
-
-### 8. Proyecto y comunidad
-
-Contribuciones, informes de problemas, identidad visual, licencias, preguntas frecuentes y glosario.
-
-[[Abrir el capítulo 8 →|Capitulo-8-Proyecto-y-comunidad]]
-
-## Principios de DylanOS
-
-- **Una aplicación por función:** Explorer para archivos, Configuration para ajustes, Store para software, Calculator para cálculos y Console para terminal.
-- **Acciones reales:** los controles modifican el sistema o abren el módulo nativo responsable; no simulan resultados.
-- **Base conocida:** Debian 13 aporta el sistema base y KDE Plasma 6 el escritorio.
-- **Identidad coherente:** Crimson `#DC143C`, negro, blanco y grises oficiales en todo el sistema.
-- **Privacidad local:** DylanOS no incorpora telemetría propia; cada aplicación externa conserva sus propias políticas.
-
-## Ayuda rápida
-
-1. Describe el síntoma y cuándo empezó.
-2. Revisa [[Diagnóstico rápido|Diagnostico-rapido]].
-3. Guarda el modelo del equipo, la versión del sistema y los mensajes de error.
-4. Busca un informe similar en [GitHub Issues](https://github.com/dylanneymarmontalvo2014-lgtm/DylanOS/issues).
-5. Si no existe, sigue [[Reportar un problema|Reportar-un-problema]].
+<p align="center">
+  Empieza con el <a href="Diagnostico-rapido"><strong>diagnóstico rápido</strong></a>,
+  busca un informe en <a href="https://github.com/dylanneymarmontalvo2014-lgtm/DylanOS/issues"><strong>GitHub Issues</strong></a>
+  o aprende a <a href="Reportar-un-problema"><strong>crear un reporte útil</strong></a>.
+</p>
 
 ---
 
-<div align="center">
-  <strong>DylanOS Crimson</strong> · Un escritorio Linux con identidad propia.
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/logo.png" alt="Logotipo DylanOS" width="48"><br>
+  <strong>DylanOS Crimson</strong><br>
+  <sub>Un escritorio Linux con identidad propia.</sub>
+</p>

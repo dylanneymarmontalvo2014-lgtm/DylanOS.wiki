@@ -1,4 +1,5 @@
-# Buscar con Spotlight
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Buscar con Spotlight</h1>
 
 DylanOS Spotlight es el lanzador rápido del sistema. Ábrelo con `Ctrl+Espacio`, con la lupa de la barra o desde Console:
 

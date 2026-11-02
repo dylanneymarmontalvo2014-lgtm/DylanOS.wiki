@@ -1,4 +1,5 @@
-# Organizar archivos y papelera
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Organizar archivos y papelera</h1>
 
 ## Carpetas personales
 

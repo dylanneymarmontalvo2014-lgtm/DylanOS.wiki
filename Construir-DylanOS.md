@@ -1,4 +1,5 @@
-# Construir DylanOS
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Construir DylanOS</h1>
 
 Construir una imagen requiere Linux amd64, acceso de administrador para el chroot y al menos 25 GB libres. El flujo oficial parte de la raíz del repositorio.
 

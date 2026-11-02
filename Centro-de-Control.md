@@ -1,4 +1,5 @@
-# Centro de Control
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Centro de Control</h1>
 
 El Centro de Control ofrece cambios rápidos sin abandonar la tarea actual. Se abre desde el área derecha de la barra superior.
 

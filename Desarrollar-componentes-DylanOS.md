@@ -1,4 +1,5 @@
-# Desarrollar componentes DylanOS
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Desarrollar componentes DylanOS</h1>
 
 ## Antes de editar
 

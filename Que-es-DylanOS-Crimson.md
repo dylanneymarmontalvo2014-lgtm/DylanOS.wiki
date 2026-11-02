@@ -1,4 +1,5 @@
-# Qué es DylanOS Crimson
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Qué es DylanOS Crimson</h1>
 
 DylanOS Crimson 1.0 es una distribución Linux de escritorio basada en **Debian 13**, **KDE Plasma 6** y **Qt 6**. Combina la estabilidad de la base Debian con un shell, una identidad visual y un conjunto de aplicaciones propias diseñadas alrededor de tareas cotidianas.
 

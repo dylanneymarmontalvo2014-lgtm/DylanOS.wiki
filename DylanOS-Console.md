@@ -1,4 +1,5 @@
-# DylanOS Console
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">DylanOS Console</h1>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-console.svg" alt="Icono de DylanOS Console" width="112">

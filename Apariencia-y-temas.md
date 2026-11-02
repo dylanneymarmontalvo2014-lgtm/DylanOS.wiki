@@ -1,4 +1,5 @@
-# Apariencia y temas
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Apariencia y temas</h1>
 
 DylanOS usa una identidad de alto contraste basada en Crimson `#DC143C`, negro `#0A0A0A`, blanco `#FFFFFF`, gris `#1A1A1A` y gris claro `#B3B3B3`.
 

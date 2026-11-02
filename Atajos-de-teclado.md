@@ -1,4 +1,5 @@
-# Atajos de teclado
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Atajos de teclado</h1>
 
 Los atajos aceleran tareas comunes. Algunos pertenecen a Plasma y pueden personalizarse; otros son propios de una aplicación.
 

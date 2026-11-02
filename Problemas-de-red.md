@@ -1,4 +1,5 @@
-# Problemas de red
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Problemas de red</h1>
 
 ## Estado general
 

@@ -1,4 +1,5 @@
-# Pantalla, sonido y energía
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Pantalla, sonido y energía</h1>
 
 ## Pantalla
 

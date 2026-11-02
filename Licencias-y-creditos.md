@@ -1,4 +1,5 @@
-# Licencias y créditos
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Licencias y créditos</h1>
 
 El código de DylanOS se distribuye bajo **GNU General Public License v3.0 o posterior**, salvo que un archivo o recurso indique expresamente otra licencia.
 

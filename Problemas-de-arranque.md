@@ -1,4 +1,5 @@
-# Problemas de arranque
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Problemas de arranque</h1>
 
 ## El USB no aparece
 

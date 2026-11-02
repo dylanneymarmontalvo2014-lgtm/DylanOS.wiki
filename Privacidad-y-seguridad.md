@@ -1,4 +1,5 @@
-# Privacidad y seguridad
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Privacidad y seguridad</h1>
 
 DylanOS no incorpora telemetría propia. Las aplicaciones, sitios web, servicios de red y repositorios externos pueden tener políticas independientes.
 

@@ -1,4 +1,5 @@
-# Problemas de audio y vídeo
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Problemas de audio y vídeo</h1>
 
 ## Audio
 

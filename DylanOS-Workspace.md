@@ -1,4 +1,5 @@
-# DylanOS Workspace
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">DylanOS Workspace</h1>
 
 DylanOS Workspace reúne seis áreas locales en una sola aplicación:
 

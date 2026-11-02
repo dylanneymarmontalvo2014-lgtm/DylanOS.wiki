@@ -1,19 +1,84 @@
-# Capítulo 3 · Aplicaciones DylanOS
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/dylanneymarmontalvo2014-lgtm/DylanOS/assets/chapter-03.png" alt="Capítulo 3: Aplicaciones DylanOS, en una composición premium carmesí" width="100%">
+</p>
 
-DylanOS ofrece un conjunto de aplicaciones propias con funciones claras y entradas de escritorio estables.
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Aplicaciones DylanOS</h1>
+<p align="center">
+  Una aplicación clara para cada tarea esencial.<br>
+  Todas comparten nombres, iconos, integración y una misma intención visual.
+</p>
 
-## Artículos
+<br>
 
-- [[Catálogo de aplicaciones|Catalogo-de-aplicaciones]] — mapa de apps propias y predeterminadas.
-- [[DylanOS Explorer|DylanOS-Explorer]] — archivos, dispositivos, papelera y operaciones KIO.
-- [[DylanOS Configuration|DylanOS-Configuration]] — 16 áreas de configuración.
-- [[DylanOS Store|DylanOS-Store]] — catálogo, instalación, biblioteca y actualizaciones.
-- [[DylanOS Workspace|DylanOS-Workspace]] — notas, proyectos, archivos básicos y monitor.
-- [[DylanOS Console|DylanOS-Console]] — terminal Kitty y entorno Bash.
-- [[Calculator y App Center|Calculator-y-App-Center]] — cálculo y exploración de apps instaladas.
+<h2 align="center">El conjunto esencial.</h2>
 
-## Regla de selección
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/apps/dylanos-explorer/assets/dylanos-explorer.svg" alt="Explorer" width="64"><br>
+      <strong>DylanOS Explorer</strong><br>
+      <sub>Archivos, dispositivos, ubicaciones KIO y papelera.</sub><br><br>
+      <a href="DylanOS-Explorer">Conocer Explorer →</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/apps/dylanos-configuration/assets/dylanos-configuration.svg" alt="Configuration" width="64"><br>
+      <strong>DylanOS Configuration</strong><br>
+      <sub>Dieciséis áreas para configurar el sistema real.</sub><br><br>
+      <a href="DylanOS-Configuration">Abrir la guía →</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-store.svg" alt="Store" width="64"><br>
+      <strong>DylanOS Store</strong><br>
+      <sub>Catálogo, instalaciones, biblioteca y actualizaciones.</sub><br><br>
+      <a href="DylanOS-Store">Explorar Store →</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-console.svg" alt="Console" width="64"><br>
+      <strong>DylanOS Console</strong><br>
+      <sub>Kitty, Bash, historial y herramientas del sistema.</sub><br><br>
+      <a href="DylanOS-Console">Usar Console →</a>
+    </td>
+  </tr>
+</table>
 
-Para cada tarea del sistema usa la aplicación DylanOS correspondiente. Los módulos KDE que sostienen funciones avanzadas se abren desde Configuration y permanecen integrados sin competir como centros de configuración separados.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Workspace</strong><br>
+      <sub>Notas, proyectos, archivos básicos y monitor.</sub><br><br>
+      <a href="DylanOS-Workspace">Abrir Workspace →</a>
+    </td>
+    <td align="center" width="33%">
+      <strong>Calculator</strong><br>
+      <sub>Cálculo cotidiano en una app Qt nativa.</sub><br><br>
+      <a href="Calculator-y-App-Center">Conocer Calculator →</a>
+    </td>
+    <td align="center" width="33%">
+      <strong>App Center</strong><br>
+      <sub>Explora y abre las aplicaciones instaladas.</sub><br><br>
+      <a href="Calculator-y-App-Center">Conocer App Center →</a>
+    </td>
+  </tr>
+</table>
 
-[[← Atajos|Atajos-de-teclado]] · [[Siguiente: Catálogo de aplicaciones →|Catalogo-de-aplicaciones]]
+<br>
+
+<p align="center">
+  <a href="Catalogo-de-aplicaciones"><strong>Ver el catálogo completo de aplicaciones →</strong></a>
+</p>
+
+> [!TIP]
+> Usa App Center para explorar lo instalado, Store para administrar software y Spotlight cuando ya sabes qué quieres abrir.
+
+<br>
+
+<p align="center">
+  <a href="Capitulo-2-Escritorio-Crimson">← Capítulo 2</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="Home">Inicio</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="Catalogo-de-aplicaciones"><strong>Explorar aplicaciones →</strong></a>
+</p>

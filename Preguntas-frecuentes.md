@@ -1,4 +1,5 @@
-# Preguntas frecuentes
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Preguntas frecuentes</h1>
 
 ## ¿DylanOS es una distribución independiente?
 

@@ -1,4 +1,5 @@
-# Catálogo de aplicaciones
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Catálogo de aplicaciones</h1>
 
 ## Aplicaciones propias
 

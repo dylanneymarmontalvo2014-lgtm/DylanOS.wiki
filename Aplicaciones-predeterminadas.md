@@ -1,4 +1,5 @@
-# Aplicaciones predeterminadas
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Aplicaciones predeterminadas</h1>
 
 DylanOS asocia tipos de contenido y tareas con una aplicación principal.
 

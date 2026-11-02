@@ -1,4 +1,5 @@
-# Recorrido por el escritorio
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Recorrido por el escritorio</h1>
 
 El escritorio de DylanOS usa KDE Plasma como base y aplica el look-and-feel `org.dylanos.crimson`. Los perfiles nuevos reciben una barra superior y un dock inferior flotante.
 

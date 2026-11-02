@@ -1,4 +1,5 @@
-# DylanOS Explorer
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">DylanOS Explorer</h1>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/apps/dylanos-explorer/assets/dylanos-explorer.svg" alt="Icono de DylanOS Explorer" width="112">

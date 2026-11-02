@@ -1,4 +1,5 @@
-# Identidad visual
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Identidad visual</h1>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/logo.png" alt="Logotipo oficial DylanOS" width="150">

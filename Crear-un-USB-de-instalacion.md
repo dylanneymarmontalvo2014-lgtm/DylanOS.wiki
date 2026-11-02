@@ -1,4 +1,5 @@
-# Crear un USB de instalación
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Crear un USB de instalación</h1>
 
 Necesitas una memoria USB cuya capacidad supere el tamaño de la imagen. Su contenido será reemplazado durante la escritura.
 

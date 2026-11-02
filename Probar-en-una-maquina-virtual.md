@@ -1,4 +1,5 @@
-# Probar en una máquina virtual
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Probar en una máquina virtual</h1>
 
 Una máquina virtual permite conocer el escritorio, revisar el instalador y practicar sin modificar las particiones del equipo. No confirma compatibilidad con Wi-Fi, Bluetooth, GPU, suspensión o periféricos físicos.
 

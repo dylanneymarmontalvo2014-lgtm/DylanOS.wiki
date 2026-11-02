@@ -1,4 +1,5 @@
-# Pruebas y QA
+<p align="center"><sub>DYLANOS CRIMSON · WIKI GENERAL</sub></p>
+<h1 align="center">Pruebas y QA</h1>
 
 Una suite verde demuestra contratos automatizados; no sustituye arranque, interacción gráfica o instalación real.
 
