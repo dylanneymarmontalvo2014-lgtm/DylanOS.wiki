@@ -47,10 +47,10 @@ Anota comando, salida relevante, hora, hardware y pasos. Elimina datos sensibles
 
 | Síntoma | Artículo |
 |---|---|
-| no llega al escritorio | [[Problemas de arranque|Problemas-de-arranque]] |
-| sin Internet | [[Problemas de red|Problemas-de-red]] |
-| sin sonido o resolución incorrecta | [[Problemas de audio y vídeo|Problemas-de-audio-y-video]] |
-| una app no abre | [[Problemas de aplicaciones|Problemas-de-aplicaciones]] |
-| disco lleno o paquetes rotos | [[Recuperación y mantenimiento|Recuperacion-y-mantenimiento]] |
+| no llega al escritorio | [Problemas de arranque](Problemas-de-arranque) |
+| sin Internet | [Problemas de red](Problemas-de-red) |
+| sin sonido o resolución incorrecta | [Problemas de audio y vídeo](Problemas-de-audio-y-video) |
+| una app no abre | [Problemas de aplicaciones](Problemas-de-aplicaciones) |
+| disco lleno o paquetes rotos | [Recuperación y mantenimiento](Recuperacion-y-mantenimiento) |
 
 [[← Capítulo 6|Capitulo-6-Solucion-de-problemas]] · [[Siguiente: Problemas de arranque →|Problemas-de-arranque]]

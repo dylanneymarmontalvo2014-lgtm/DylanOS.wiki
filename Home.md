@@ -14,20 +14,20 @@
 
 | Quiero… | Empieza aquí |
 |---|---|
-| conocer el sistema | [[Qué es DylanOS Crimson|Que-es-DylanOS-Crimson]] |
-| comprobar si mi equipo es compatible | [[Requisitos y compatibilidad|Requisitos-y-compatibilidad]] |
-| obtener una imagen oficial | [[Descargas y verificación|Descargas-y-verificacion]] |
-| probar DylanOS sin instalar | [[Probar en una máquina virtual|Probar-en-una-maquina-virtual]] |
-| preparar un USB | [[Crear un USB de instalación|Crear-un-USB-de-instalacion]] |
-| instalar en un disco | [[Instalar DylanOS|Instalar-DylanOS]] |
-| aprender a usar el escritorio | [[Recorrido por el escritorio|Recorrido-por-el-escritorio]] |
-| buscar apps y proyectos | [[Buscar con Spotlight|Buscar-con-Spotlight]] |
-| administrar archivos | [[DylanOS Explorer|DylanOS-Explorer]] |
-| cambiar ajustes del sistema | [[DylanOS Configuration|DylanOS-Configuration]] |
-| instalar o actualizar programas | [[DylanOS Store|DylanOS-Store]] |
-| usar la terminal | [[DylanOS Console|DylanOS-Console]] |
-| resolver un fallo | [[Diagnóstico rápido|Diagnostico-rapido]] |
-| contribuir al proyecto | [[Cómo contribuir|Como-contribuir]] |
+| conocer el sistema | [Qué es DylanOS Crimson](Que-es-DylanOS-Crimson) |
+| comprobar si mi equipo es compatible | [Requisitos y compatibilidad](Requisitos-y-compatibilidad) |
+| obtener una imagen oficial | [Descargas y verificación](Descargas-y-verificacion) |
+| probar DylanOS sin instalar | [Probar en una máquina virtual](Probar-en-una-maquina-virtual) |
+| preparar un USB | [Crear un USB de instalación](Crear-un-USB-de-instalacion) |
+| instalar en un disco | [Instalar DylanOS](Instalar-DylanOS) |
+| aprender a usar el escritorio | [Recorrido por el escritorio](Recorrido-por-el-escritorio) |
+| buscar apps y proyectos | [Buscar con Spotlight](Buscar-con-Spotlight) |
+| administrar archivos | [DylanOS Explorer](DylanOS-Explorer) |
+| cambiar ajustes del sistema | [DylanOS Configuration](DylanOS-Configuration) |
+| instalar o actualizar programas | [DylanOS Store](DylanOS-Store) |
+| usar la terminal | [DylanOS Console](DylanOS-Console) |
+| resolver un fallo | [Diagnóstico rápido](Diagnostico-rapido) |
+| contribuir al proyecto | [Cómo contribuir](Como-contribuir) |
 
 ## Capítulos
 
