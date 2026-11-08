@@ -35,6 +35,8 @@
 - [[Workspace|DylanOS-Workspace]]
 - [[Console|DylanOS-Console]]
 - [[Calculator y App Center|Calculator-y-App-Center]]
+- [[Browser|DylanOS-Browser]]
+- [[Process|DylanOS-Process]]
 
 ### 04 · Configurar
 

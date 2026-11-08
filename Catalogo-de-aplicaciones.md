@@ -14,10 +14,12 @@
 | DylanOS Calculator | cálculos | `dylanos-calculator` |
 | DylanOS App Center | aplicaciones instaladas | `dylanos-app-center` |
 | DylanOS Installer | instalación del sistema | `dylanos-installer` |
+| DylanOS Browser | navegador web basado en Gecko | `dylanos-browser` |
+| DylanOS Process | procesos y recursos del sistema | `dylanos-process` |
 
 ## Aplicaciones predeterminadas
 
-La selección base incluye Firefox ESR para web, Kate para texto, VLC para vídeo, Gwenview para imágenes, Ark para archivos comprimidos, Okular para documentos, LibreOffice para oficina, Elisa para música, Kamoso para cámara y Thunderbird para correo.
+La selección base incluye Firefox ESR para web, Kate para texto, VLC para vídeo, Gwenview para imágenes, Ark para archivos comprimidos, Okular para documentos, LibreOffice para oficina, Elisa para música, Kamoso para cámara y Thunderbird para correo. DylanOS Browser se mantiene como integración en preparación hasta disponer de un candidato de paquete listo para sustituirlo.
 
 El perfil de desarrollo añade Git, OpenSSH, compiladores C/C++, Python, Node.js, npm, CMake, Ninja, GDB, Podman, ripgrep, shellcheck y Visual Studio Code desde el repositorio oficial de Microsoft.
 

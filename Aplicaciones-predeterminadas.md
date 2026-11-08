@@ -28,6 +28,8 @@ Las carpetas deben abrirse con `org.dylanos.explorer`. Si otra aplicación toma 
 
 El navegador predeterminado abre búsquedas de Spotlight y enlaces de otras apps. Cambiarlo afecta todo el escritorio; prueba un enlace HTTPS después.
 
+DylanOS Browser tiene identidad, lanzador e icono propios, pero todavía no es el navegador predeterminado de la imagen: Firefox ESR conserva esa función mientras termina la integración del paquete.
+
 ## Terminal
 
 El comando visible es `dylanos-console`. Aunque Kitty sea el motor, usa el lanzador DylanOS para obtener nombre, icono y configuración correctos.
