@@ -42,6 +42,20 @@
       <a href="DylanOS-Console">Usar Console →</a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-browser.svg" alt="Browser" width="64"><br>
+      <strong>DylanOS Browser</strong><br>
+      <sub>Navegación web propia sobre Gecko, en integración de paquete.</sub><br><br>
+      <a href="DylanOS-Browser">Conocer Browser →</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-process.svg" alt="Process" width="64"><br>
+      <strong>DylanOS Process</strong><br>
+      <sub>Procesos, sensores, recursos y señales con datos reales.</sub><br><br>
+      <a href="DylanOS-Process">Conocer Process →</a>
+    </td>
+  </tr>
 </table>
 
 <table>
@@ -60,23 +74,6 @@
       <strong>App Center</strong><br>
       <sub>Explora y abre las aplicaciones instaladas.</sub><br><br>
       <a href="Calculator-y-App-Center">Conocer App Center →</a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-browser.svg" alt="Browser" width="64"><br>
-      <strong>DylanOS Browser</strong><br>
-      <sub>Navegación web propia sobre Gecko, en integración de paquete.</sub><br><br>
-      <a href="DylanOS-Browser">Conocer Browser →</a>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/dylanneymarmontalvo2014-lgtm/DylanOS/development/branding/icons/dylanos-process.svg" alt="Process" width="64"><br>
-      <strong>DylanOS Process</strong><br>
-      <sub>Procesos, sensores, recursos y señales con datos reales.</sub><br><br>
-      <a href="DylanOS-Process">Conocer Process →</a>
     </td>
   </tr>
 </table>
